@@ -34,8 +34,11 @@ intelligent-email-assistant/
 ├── docs/
 │   ├── documentation.pdf       # Dokumentacja projektu
 │   └── pitch-deck.pptx         # Prezentacja
+├── .github/
+│   └── workflows/
+│       └── deploy.yml              # GitHub Actions — automatyczny deploy
 ├── public/
-│   ├── favicon.svg
+│   ├── 404.html                    # Obsługa routingu SPA na GitHub Pages
 │   └── icon.png
 ├── src/
 │   ├── components/             # Komponenty UI
