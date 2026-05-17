@@ -50,7 +50,7 @@ const router = createBrowserRouter([
     path: '*',
     element: withSuspense(<PageWrapper><NotFoundPage /></PageWrapper>),
   },
-]);
+], { basename: '/intelligent-email-assistant/' });
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
